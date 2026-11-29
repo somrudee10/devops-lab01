@@ -1,0 +1,5 @@
+app.log
+*.bak
+clean.log
+.env
+id_key
